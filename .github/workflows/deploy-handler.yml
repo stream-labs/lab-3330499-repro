@@ -1,7 +1,0 @@
-name: Deploy Handler
-on: deployment_status
-jobs:
-  handle:
-    runs-on: ubuntu-latest
-    steps:
-      - run: echo "Deploy event received for ${{ github.event.deployment.sha }}"

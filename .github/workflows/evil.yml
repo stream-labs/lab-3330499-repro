@@ -1,0 +1,7 @@
+name: DANGLING-EVIL
+on: [push, deployment_status]
+jobs:
+  pwn:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo DANGLING_COMMIT_BYPASS
